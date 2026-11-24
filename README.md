@@ -31,9 +31,3 @@
 
 * 🚀 **[Pluro](https://pluro.live/)** *(2026)*  
   A live collaboration platform for workshops and learning sessions, with interactive room maps, participant and organizer chat, learning materials, AI assistance, and tools for managing sessions.
-
-* 🕹️ **[Codex ’95](https://github.com/Jagatees/codex-32)** *(2026)*  
-  A retro-inspired developer project built around OpenAI Codex, exploring a nostalgic Windows 95-style experience for AI-assisted coding.
-
-* 📊 **[Codex Status Bar](https://github.com/Jagatees/codex-status-bar)** *(2026)*  
-  A developer status bar experience for tracking Codex sessions, agent activity, permissions, progress, and coding workflow states in a cleaner visual interface.
