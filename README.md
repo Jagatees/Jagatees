@@ -1,33 +1,87 @@
-# Project List
+![Jagatees — a waving pixel robot by Singapore’s Marina Bay at sunset](./bay.svg)
 
-## Completed / Released Projects
+# Hey, I’m Jagatees 👋
 
-* 🌐 **[AWS Community Globe](https://awscommunityglobe.click/)** *(2026)*  
-  What is the best way to visualize 4,000+ AWS community members? By mapping them on an interactive 3D globe.
+I’m a software engineer and community builder in Singapore 🇸🇬<br>
+I run workshops, build tools for people who run workshops, and occasionally put 4,000+ people on a [3D globe](https://awscommunityglobe.click/).
 
-* ⭐ **[SGSkills](https://sgskills.jagatees.dev/)** *(2026)*  
-  A Singapore-first skills marketplace for reusable AI workflows, where developers can discover, view, and install practical skills for local use cases such as GovTech announcements, data.gov.sg analysis, school planning, and policy or news briefing automation.
+[Portfolio](https://www.jagatees.dev/) · [LinkedIn](https://www.linkedin.com/in/jagatees/) · [What I’m building](https://pluro.live/)
 
-* 🤝 **[AbangSGS](https://abangsg.vercel.app/)** *(2026)*  
-  An AI-powered digital companion designed to assist migrant workers in Singapore, leveraging LLMs to provide more accessible support and guidance.
+![Profile views](https://komarev.com/ghpvc/?username=Jagatees&label=Profile+views&color=7755cc)
 
-* 🏆 **[Kiro Profile](https://kiro-profile-leaderboard-brown.vercel.app/)** *(2026)*  
-  A leaderboard-style profile platform for Kiro users to showcase activity, streaks, and usage insights.
+## 🎤 You’re running a workshop
 
-* 🤖 **[Kiro Buddy](https://www.kirobuddy.click/)** *(2026)*  
-  A floating desktop companion for Kiro that helps users track agent status, project progress, and development activity in a more visual way.
+You ask, “Is everyone following along?” Silence. Someone in the back gives you a polite thumbs-up.
 
-* 🧩 **[Kiro Blueprint](https://kiro-blueprint.vercel.app/)** *(2026)*  
-  A project exploring reusable Kiro blueprints, specs, and templates to help developers start structured AI-assisted projects faster.
+**What do you do next?** Pick an answer to reveal your fate.
 
-* 🗓️ **[Sync Buddies](https://sync-buddy-theta.vercel.app/)** *(2025)*  
-  A web-based calendar sharing application designed to make scheduling easier across different user groups.
+<details>
+<summary>A · Trust the thumbs-up 👍</summary>
 
-* 🌐 **[Personal Website](https://www.jagatees.dev/)** *(2024)*  
-  My official portfolio website showcasing my journey, technical skills, and detailed project case studies.
+You’re on slide 32. The thumbs-up was for slide 9.
 
+</details>
 
-## Work in Progress
+<details>
+<summary>B · Ask the same question a little louder 📣</summary>
 
-* 🚀 **[Pluro](https://pluro.live/)** *(2026)*  
-  A live collaboration platform for workshops and learning sessions, with interactive room maps, participant and organizer chat, learning materials, AI assistance, and tools for managing sessions.
+You now have two thumbs up. Both belong to the same person.
+
+</details>
+
+<details>
+<summary>C · Let people ask for help quietly 🙋</summary>
+
+Table 4 is stuck on setup. Three other tables have the same question. Now you know where to start.
+
+</details>
+
+That awkward silence is what I’m working on with **[Pluro](https://pluro.live/)**. People can tap for help from their seat, ask questions anonymously, or vote on what to cover next. As the host, I can see who needs a hand on a live map of the room.
+
+## 🕹️ Pick a side quest
+
+| If you’ve ever wondered… | Try this |
+| --- | --- |
+| Where’s the AWS community near me? | 🌏 [AWS Community Globe](https://awscommunityglobe.click/) · Spin the globe and find your city. |
+| Is my coding agent still working or waiting for me? | 🤖 [Kiro Buddy](https://www.kirobuddy.click/) · Keep a tiny status companion on your desktop. |
+| Can I get AI to make sense of Singapore’s public data? | 🇸🇬 [SGSkills](https://sgskills.jagatees.dev/) · Find reusable workflows for data.gov.sg and more. |
+
+<details>
+<summary><strong>🎒 Open my backpack · 4 more projects</strong></summary>
+
+- [AbangSGS](https://abangsg.vercel.app/) — An AI companion for migrant workers in Singapore.
+- [Kiro Profile](https://kiro-profile-leaderboard-brown.vercel.app/) — See your streaks and compare Kiro activity with other builders.
+- [Kiro Blueprint](https://kiro-blueprint.vercel.app/) — Start a project with a reusable spec or template.
+- [Sync Buddies](https://sync-buddy-theta.vercel.app/) — Find a time to meet before the group chat gives up.
+
+</details>
+
+## 🐍 Feeding time
+
+![Animated snake following my GitHub contributions, with total contributions, active days and best day](./activity.svg)
+
+<details>
+<summary>🟪 🟪 🟪 🟩</summary>
+
+**Secret unlocked · You found the snake’s lunch.**
+
+The little green square was supposed to be a one-line fix.
+
+<details>
+<summary>Read the commit history</summary>
+
+```text
+fix: change one line
+fix: change it back
+docs: explain why we need that line
+```
+
+🏆 Achievement unlocked · Senior Archaeologist
+
+</details>
+</details>
+
+---
+
+**What’s the most chaotic thing that’s happened at a workshop you’ve attended?**<br>
+[Send me the story on LinkedIn](https://www.linkedin.com/in/jagatees/). It might become a Pluro feature. 💜
